@@ -1,5 +1,4 @@
 # Colab: use its compatible CUDA-enabled torch and torchvision installations.
-# Other dependencies used by the notebook (only Ultralytics version verified).
 SoccerNet
 ultralytics==8.4.230
 torch
