@@ -33,7 +33,7 @@ Main dependencies: SoccerNet, Ultralytics, PyTorch, torchvision, OpenCV, pandas,
 ### 1. Set up Colab and storage
 
 1. Download `FinalProjectReport.ipynb` from this repository and open it in [Google Colab](https://colab.research.google.com/).
-2. Select **Runtime → Change runtime type → T4 GPU** (or another compatible GPU).
+2. Select a GPU with **at least** the Tesla T4 NVIDIA specifications.
 3. Run the environment setup and Drive mounting cells. Create the project directory in your own Google Drive; the notebook uses the following paths by default:
 
 ```python
