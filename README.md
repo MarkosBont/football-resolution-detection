@@ -3,6 +3,7 @@
 **Does fine-tuning across multiple source resolutions improve football object detection at unseen resolutions?**
 
 Final project for Deep Learning for Computer Vision (COMS 4995), Columbia University. 
+
 Author: Markos Bontozoglou - UNI: mb5644
 
 ## Overview
